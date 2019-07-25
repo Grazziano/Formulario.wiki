@@ -15,3 +15,7 @@
     categoria varchar(200) NOT null,
     PRIMARY KEY (id)
 )`
+
+### Tabela fornecedor
+
+`CREATE TABLE fornecedor( id int AUTO_INCREMENT, fornecedor varchar(200) not null, PRIMARY KEY (id) )`
