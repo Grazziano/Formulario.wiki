@@ -18,4 +18,17 @@
 
 ### Tabela fornecedor
 
-`CREATE TABLE fornecedor( id int AUTO_INCREMENT, fornecedor varchar(200) not null, PRIMARY KEY (id) )`
+`CREATE TABLE fornecedor(
+id int AUTO_INCREMENT,
+fornecedor varchar(200) not null,
+PRIMARY KEY (id) )`
+
+### Tabela usuarios
+`CREATE TABLE usuarios(
+	id int AUTO_INCREMENT,
+    nome varchar(200) NOT null,
+    email varchar(200) NOT null,
+    senha varchar(15) NOT null,
+    acesso int(2) NOT null,
+    PRIMARY KEY (id)      
+)`
