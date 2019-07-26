@@ -30,5 +30,6 @@ PRIMARY KEY (id) )`
     email varchar(200) NOT null,
     senha varchar(15) NOT null,
     acesso int(2) NOT null,
+    status varchar(50),
     PRIMARY KEY (id)      
 )`
